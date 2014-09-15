@@ -30,3 +30,4 @@
 	   callback:function(){}
 	};
  ```
+可以参考weshare.html及wechat.js的备注进行使用
