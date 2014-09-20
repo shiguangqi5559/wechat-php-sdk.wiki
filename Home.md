@@ -32,6 +32,9 @@ https://mp.weixin.qq.com/cgi-bin/readtemplate?t=business/course2_tmpl&lang=zh_CN
     > wechat.js
     > 微信内嵌网页功能调用js
 
+ - [[API接口错误码]]
+    > errCode.php
+    > 当调用API接口失败时，可以用此类来换取失败原因的中文说明。
 
 
 
